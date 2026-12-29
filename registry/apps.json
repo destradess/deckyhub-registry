@@ -11560,6 +11560,15 @@
       "category": "Mod Managers",
       "detect": { "type": "decky-plugin", "names": ["Decky Mod 管理器"] },
       "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "friend-activity",
+      "name": "Friend Activity",
+      "description": "Native Steam Friend Activity feed in the Quick Access Menu, with Rate up, comments, status posts, and game tags.",
+      "repo": "destradess/friend-activity-decky",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["Friend Activity"] },
+      "asset": { "include": ["Friend-Activity-", ".zip"], "exclude": ["source"] }
     }
   ]
 }

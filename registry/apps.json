@@ -11560,6 +11560,195 @@
       "category": "Mod Managers",
       "detect": { "type": "decky-plugin", "names": ["Decky Mod 管理器"] },
       "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "decky-2p",
+      "name": "2P",
+      "description": "Player Two lets you ask AI about a game or work on a local project in Decky Quick Access.",
+      "repo": "zxypro1/decky-2p",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["2P"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "mime-steam",
+      "name": "Mime",
+      "description": "Use Mime as a Steam Play compatibility tool.",
+      "repo": "vexcited/mime-steam",
+      "category": "Launch Options",
+      "detect": { "type": "decky-plugin", "names": ["Mime"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "exiledeck",
+      "name": "ExileDeck",
+      "description": "Path of Exile 2 interactive price-checker overlay and Runeshape scanner for Steam Deck.",
+      "repo": "skonuksal/ExileDeck",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["ExileDeck"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "cyangata-decky-discord-integration",
+      "name": "Decky Discord Integration",
+      "description": "Runs Flatpak Discord headlessly in Steam Gaming Mode, reports the active game and Linux distro or device via Discord Rich Presence...",
+      "repo": "Cyangata/Decky-Discord-Integration",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["Decky Discord Integration"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "decky-brightness-control",
+      "name": "Decky Brightness Control",
+      "description": "Control brightness of external monitors and TVs via DDC/CI directly above the Volume and Microphone sliders in Steam's Quick Access Menu.",
+      "repo": "Cyangata/Decky-Brightness-Control",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["Decky Brightness Control"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "deckyoptimako",
+      "name": "OptiMako",
+      "description": "Manage MAKO frame generation and OptiScaler FSR 4.1.2 Lite upscaling per game with Decky Loader on Linux",
+      "repo": "Fing3rSalad/DeckyOptiMako",
+      "category": "Frame Generation",
+      "detect": { "type": "decky-plugin", "names": ["OptiMako"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "decky-picture-in-picture",
+      "name": "Picture-in-Picture",
+      "description": "Watch your favorite stream while you game!",
+      "repo": "JDLKMR/Decky-Picture-in-Picture",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["Picture-in-Picture"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "deckpalette",
+      "name": "DeckPalette",
+      "description": "Colour looks, sliders and screen effects, with separate colours per game.",
+      "repo": "jyennes/deckpalette",
+      "category": "Customization",
+      "detect": { "type": "decky-plugin", "names": ["DeckPalette"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "decky-atlas8",
+      "name": "Atlas 8",
+      "description": "Decky Loader plugin for the Acer Predator Atlas 8: fans, stick-ring and logo lighting, and rumble strength in Steam's Quick Access menu",
+      "repo": "Mezigore/decky-atlas8",
+      "category": "Controllers",
+      "detect": { "type": "decky-plugin", "names": ["Atlas 8"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "perigeo",
+      "name": "Perigeo",
+      "description": "Enciende y apaga tu PC de juego desde la Steam Deck y juega con Moonlight.",
+      "repo": "jfrmorales/perigeo",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["Perigeo"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "claude-decky",
+      "name": "Claude Ally",
+      "description": "Abre Claude Code en la carpeta de cada juego, con texto o voz, para instalar mods y arreglar compatibilidad. No oficial.",
+      "repo": "DeliVali/claude-decky",
+      "category": "Launch Options",
+      "detect": { "type": "decky-plugin", "names": ["Claude Ally"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "deckystore",
+      "name": "DeckyStore",
+      "description": "DeckyStore · 面向 Steam Deck 的 Decky Loader 插件，支持整库搜索、个人云盘、下载管理和 Steam 快捷方式导入",
+      "repo": "baixiaoshengofficial/DeckyStore",
+      "category": "Game Libraries",
+      "detect": { "type": "decky-plugin", "names": ["DeckyStore"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "decky-speeddial",
+      "name": "decky-speeddial",
+      "description": "A speed dial / favorites new-tab page for Steam Deck, served via the decky-web-server plugin.",
+      "repo": "binarygeek119/decky-speeddial",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["decky-speeddial"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "decky-throne",
+      "name": "Throne VPN",
+      "description": "Control Throne (sing-box: VLESS/Reality, XHTTP, Hysteria2, Trojan, Shadowsocks...) from Game Mode: connect, pick a server...",
+      "repo": "solidkeffir/decky-throne",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["Throne VPN"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "couchside-decky",
+      "name": "Couchside",
+      "description": "Turn your phone into your Steam Deck / SteamOS box's dashboard, console, and controller — and a remote for your TV.",
+      "repo": "emerytech/couchside-decky",
+      "category": "Controllers",
+      "detect": { "type": "decky-plugin", "names": ["Couchside"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "decky-bitwarden",
+      "name": "Decky Bitwarden",
+      "description": "Access your Bitwarden or Vaultwarden vault directly from your Steam Deck.",
+      "repo": "binarygeek119/decky-bitwarden",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["Decky Bitwarden"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "decky-hdr-manager",
+      "name": "HDR Manager",
+      "description": "Remembers HDR on/off per game on external HDR displays.",
+      "repo": "jdobes/decky-hdr-manager",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["HDR Manager"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "decky-shortcut-editor",
+      "name": "Shortcut Editor",
+      "description": "Edit the target and start directory of non-Steam shortcuts in Game Mode.",
+      "repo": "Presswerk65/decky-shortcut-editor",
+      "category": "Game Libraries",
+      "detect": { "type": "decky-plugin", "names": ["Shortcut Editor"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "decky-screen-blank",
+      "name": "ScreenBlank",
+      "description": "Turns the Deck screen off while the controller keeps working normally.",
+      "repo": "brunocasado/decky-screen-blank",
+      "category": "Controllers",
+      "detect": { "type": "decky-plugin", "names": ["ScreenBlank"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "hide-family-recent-games",
+      "name": "hide family recent games",
+      "description": "Hides Steam Family games from Recent Games on the home screen.",
+      "repo": "Hashiphoto/hide-family-recent-games",
+      "category": "Game Libraries",
+      "detect": { "type": "decky-plugin", "names": ["hide family recent games"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "malory",
+      "name": "Malory",
+      "description": "Malory v0.9.6 no-Unity source prerelease. Experimental offline game diagnostics and developer tooling.",
+      "repo": "sterling0x1/malory",
+      "category": "Performance",
+      "detect": { "type": "decky-plugin", "names": ["Malory"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
     }
   ]
 }
